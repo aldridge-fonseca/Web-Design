@@ -21,7 +21,7 @@ This repository contains early web-design exercises written as plain static file
 Python 3 is used only to serve the static files; no package installation is required.
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server --bind 127.0.0.1 8000
 ```
 
 While the server is running, open one of these pages:
