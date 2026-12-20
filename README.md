@@ -33,6 +33,16 @@ While the server is running, open one of these pages:
 
 Stop the server with `Ctrl+C`.
 
+## Known issues
+
+The code here is kept exactly as it was submitted. These bugs were found during a 2026 review and deliberately **not** fixed in the archived code:
+
+- In `CSS3/teams.html` the active **Teams** navigation link does not point at the Teams page itself.
+- `CSS3/history.html` has a malformed USA Ultimate URL (URL-scheme typo), so that link does not open.
+- `HTML5/finalproject.html` loads `css/finalproject.css`, which does not exist; the page renders unstyled (the existing stylesheet lives under `CSS3/`).
+
+Tested fixes are preserved, unmerged, on the [`fix/coursework-navigation`](https://github.com/aldridge-fonseca/Web-Design/tree/fix/coursework-navigation) branch ([pull request #2](https://github.com/aldridge-fonseca/Web-Design/pull/2)), if you ever need working versions.
+
 ## Limitations
 
 - These are preserved learning exercises, not a polished or production-ready website.
