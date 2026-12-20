@@ -45,7 +45,3 @@ Stop the server with `Ctrl+C`.
 ## Contributing
 
 This repository is preserved for reference and is not actively maintained. Issues or pull requests may not be reviewed.
-
-## License
-
-[MIT](LICENSE). Any course-provided templates, text, media, or other third-party material remain subject to their original terms.
