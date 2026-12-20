@@ -36,8 +36,8 @@ Stop the server with `Ctrl+C`.
 ## Limitations
 
 - These are preserved learning exercises, not a polished or production-ready website.
-- `HTML5/finalproject.html` references `css/finalproject.css`, but that file does not exist under `HTML5/`; the page therefore renders without its intended stylesheet.
-- Some external images and links depend on third-party URLs, and at least one archived link contains a URL-scheme typo; external resources may fail to load.
+- Both final-project pages use [the shared stylesheet](CSS3/css/finalproject.css). Serve the repository root so that both pages can load it.
+- Some external images and links depend on third-party URLs and may fail to load.
 - `HTML5/index.html` is an early practice page with informal placeholder content.
 - No automated tests, accessibility checks, browser-compatibility checks, or deployment workflow are included.
 - The repository does not document provenance or licenses for the bundled media files.
